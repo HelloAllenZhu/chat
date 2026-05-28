@@ -1,4 +1,4 @@
-# Ephemeral E2EE Chat
+# XChat
 
 一个无数据库、无消息落盘的匿名聊天室示例。后端使用 Go WebSocket 做临时房间中继，前端使用 Vue 3 + TypeScript + WebCrypto 在浏览器端加密/解密消息。
 
